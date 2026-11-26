@@ -1,0 +1,161 @@
+body{
+    background-image: url('background.png');
+    padding: 0;
+    margin: 0;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+
+h1{
+    color:rgb(252, 151, 0);
+    font-size: 100px;
+    font-weight: 900;
+    position: relative;
+    left: 0%;
+    top: 0%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.content p{
+    color: white;
+    font-family: papyrus;
+    font-size: 60px;
+    position: relative;
+  
+    left: 0%;
+}
+.start button{
+    color: black;
+    border: 10px;
+    background-color: rgba(255, 175, 83, 0.514);
+    border-color: rgb(0, 0, 0);
+    border-radius: 0px;
+    padding: 2px 30px;
+    border-style: solid;
+    font-size: 40px;
+    cursor: pointer;
+    position: relative;
+    left: 0%;
+    bottom: 0;
+    
+    
+}
+.start button:hover{
+    transition: 0.5s;
+    color: white;
+    background-color: orange;
+    border-color: orange;
+    
+}
+.content{
+    
+    display: block;
+}
+.game{
+    size: 0px;
+    display: block;
+   
+
+    
+}
+
+
+.hit{
+    color: black;
+    border: 0.625rem;
+    background-color: rgba(255, 255, 255, 0.623);
+    border-color: rgb(0, 0, 0);
+    border-radius: 0px;
+    padding: 1.2rem 2.1rem;
+    border-style: solid;
+    font-size: 2.5rem;
+    cursor: pointer;
+    position: absolute;
+    bottom: 30%;
+    left: 70%;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.hit:hover{
+    
+    transition: 0.5s;
+    background-color: rgb(107, 107, 107);
+    border-color: rgb(255, 255, 255);
+    padding: 1.22rem 2.12rem;
+
+}
+.stand{
+    color: black;
+    border: 1.25rem;
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(115, 252, 4, 0.952);
+    border-radius: 10%;
+    background-color: green;
+    padding: 3rem;
+    border-style: solid;
+    font-size: 2.5rem;
+    cursor: pointer;
+    position: absolute;
+    bottom: 60%;
+    left: 70%;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.stand:hover{
+    
+    transition: 0.5s;
+    background-color: rgba(115, 255, 0, 0.966);
+    border-color: rgb(255, 255, 255);
+    
+    
+}
+.current{
+    position: absolute;
+    bottom: 15.1%;
+    font-size: 1.5625rem;
+    left: 43%;
+    color: white;
+    width: 14.9%;;
+    font-family: impact;
+    text-align: center;
+    background-color: rgb(0, 194, 0);
+    padding: 2% 0;
+    border: 0.3125rem;
+    border-color: black;
+    box-shadow: 0 0.25rem 0.5rem 0 rgba(21, 255, 0, 0.2), 0 0.375rem 1.25rem 0 rgba(0, 255, 13, 0.19);
+    display: block;
+}
+.need{
+    position: absolute;
+    bottom: 67%;
+    font-size: 1.5625rem;
+    left: 42%;
+    color: white;
+    width: 15.6%;;
+    font-family: impact;
+    text-align: center;
+    background-color: rgb(1, 100, 194);
+    padding: 1.9% 0;
+    border: 0.3125rem;
+    border-color: black;
+    box-shadow: 0 0.25rem 0.5rem 0 rgba(0, 157, 255, 0.2), 0 0.375rem 1.25rem 0 rgba(0, 42, 255, 0.19);
+}
+
+.limit{
+    position: absolute;
+    bottom: -3%;
+    font-size: 1.5625rem;
+    left: 41.6%;
+    color: white;
+    width: 21.2%;;
+    font-family: impact;
+    text-align: center;
+  
+    background-color: rgb(194, 1, 1);
+    padding: 2.4% 0px;
+    border: 0.3125rem;
+    border-color: black;
+    box-shadow: 0 0.25rem 0.5rem 0 rgba(255, 0, 0, 0.2), 0 0.375rem 1.25rem 0 rgba(255, 0, 0, 0.19);
+}
